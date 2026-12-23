@@ -1,0 +1,39 @@
+version: 1
+name: invoice-chaser
+runtime: python
+entry: src/server.py
+build:
+  install: pip install -r requirements.txt
+startCommand:
+  type: http
+  command: python3 src/server.py
+pricing:
+  protocol: x402
+  network: base
+  recipient: "0x73cf2b2eb72a243602e9dcda9efec6473e5c1741"
+  asset: usdc
+  tools:
+    - name: latefee.calculate
+      price: "0.01"
+      description: Late fee on an overdue US invoice, state cap checked
+    - name: latefee.check_state_cap
+      price: "0.01"
+      description: What late fee a US state allows on a business invoice
+    - name: invoice.draft_reminder_email
+      price: "0.02"
+      description: Ready-to-send overdue-invoice reminder email (friendly/reminder/firm)
+    - name: invoice.draft_demand_letter
+      price: "0.05"
+      description: Formal written demand-for-payment letter template
+    - name: rate.calculate_hourly
+      price: "0.01"
+      description: Freelancer hourly rate from salary/income target
+    - name: invoice.calculate_total
+      price: "0.01"
+      description: Invoice total from line items, tax and discount
+    - name: budget.plan_irregular_income
+      price: "0.02"
+      description: Monthly budget plan for irregular freelancer income
+    - name: cashflow.forecast_13_week
+      price: "0.02"
+      description: 13-week cash-flow forecast for freelancers/small business
