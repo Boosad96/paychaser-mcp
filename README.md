@@ -47,4 +47,4 @@ Free hosting tier: 1 server. No Stripe/KYC needed for the x402 route.
 
 Disclaimer: calculations and templates are general information, not legal advice.
 
-> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://mcp-launch-kit.pages.dev/
+> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://kit.loopkit.site/
